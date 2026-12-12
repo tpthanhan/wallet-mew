@@ -49,6 +49,7 @@
   "scripts": {
     "start": "expo start",
     "prebuild": "npx expo prebuild --clean",
+    "all:preview": "eas build --platform all --profile preview",
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo run:android",
     "ios": "expo run:ios",
