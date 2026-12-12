@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+  <defs>
+    <linearGradient id="fur" x2="0" y2="1">
+      <stop stop-color="#294541"/><stop offset="1" stop-color="#102825"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0.3" y2="1">
+      <stop stop-color="#FFF49B"/><stop offset="0.58" stop-color="#FFDA57"/><stop offset="1" stop-color="#FFB52F"/>
+    </linearGradient>
+    <path id="head" d="M83 176Q80 123 94 73Q101 48 126 58L208 101Q256 91 304 101L386 58Q411 48 418 73Q432 123 429 176C480 265 445 332 364 354Q256 383 148 354C67 332 32 265 83 176Z"/>
+    <path id="paw" d="M121 337C131 307 167 302 195 319C220 334 224 363 206 382C193 396 170 396 150 387Q111 371 121 337Z"/>
+    <path id="smile" d="M146 220Q166 185 188 220M324 220Q346 185 366 220"/>
+    <path id="star" d="M256 289Q266 345 313 355Q267 365 256 421Q245 365 199 355Q246 345 256 289Z"/>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <use href="#head" fill="url(#fur)" stroke="#102825" stroke-width="9"/>
+    <path d="M114 151Q111 118 119 87L173 116ZM398 151Q401 118 393 87L339 116Z" fill="#FFAB9A"/>
+    <use href="#smile" fill="none" stroke="#FFFBEC" stroke-width="17"/>
+    <path d="M122 254L145 251M367 251L390 254" stroke="#FFAA98" stroke-width="17"/>
+    <path d="M203 248Q210 222 235 221Q248 220 256 206Q264 220 277 221Q302 222 309 248Q322 282 256 292Q190 282 203 248Z" fill="#FFF9E9"/>
+    <path d="M242 236Q256 231 270 236Q271 241 256 251Q241 241 242 236Z" fill="#132C29"/>
+    <path d="M228 254Q242 268 256 248Q270 268 284 254" stroke="#132C29" fill="none" stroke-width="8"/>
+    <circle cx="256" cy="363" r="94" fill="#F29A28" stroke="#102825" stroke-width="11"/>
+    <circle cx="256" cy="355" r="85" fill="url(#gold)" stroke="#FFE990" stroke-width="8"/>
+    <circle cx="256" cy="355" r="66" fill="none" stroke="#E79823" stroke-width="7"/>
+    <use href="#star" transform="translate(256 355) scale(.78) translate(-256 -355)" fill="#B96714"/>
+    <g fill="#FFF9E9" stroke="#102825" stroke-width="11">
+      <use href="#paw"/><use href="#paw" transform="translate(512 0) scale(-1 1)"/>
+    </g>
+  </g>
+</svg>
