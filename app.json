@@ -8,7 +8,11 @@
     "scheme": "walletmew",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/images/icon.png"
+      "icon": "./assets/images/icon.png",
+      "bundleIdentifier": "com.tpthanhan.walletmew",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -16,7 +20,9 @@
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.tpthanhan.walletmew",
+      "allowBackup": false
     },
     "web": {
       "output": "server",
@@ -53,6 +59,12 @@
         "projectId": "bd92ddf8-d7b3-4413-bc3d-598d37288963"
       }
     },
-    "owner": "tpthanhan"
+    "owner": "tpthanhan",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/bd92ddf8-d7b3-4413-bc3d-598d37288963"
+    }
   }
 }

@@ -1,6 +1,9 @@
 {
   "build": {
-    "development": { "developmentClient": true, "distribution": "internal" },
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
     "preview": {
       "distribution": "internal",
       "developmentClient": true,
@@ -15,5 +18,8 @@
       },
       "channel": "preview"
     }
+  },
+  "cli": {
+    "appVersionSource": "remote"
   }
 }
