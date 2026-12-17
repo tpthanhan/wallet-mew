@@ -6,7 +6,7 @@
     },
     "preview": {
       "distribution": "internal",
-      "developmentClient": true,
+      "developmentClient": false,
       "autoIncrement": true,
       "ios": {
         "simulator": false,
