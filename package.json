@@ -53,6 +53,7 @@
     "all:preview": "eas build --platform all --profile preview",
     "android:preview": "eas build --platform android --profile preview",
     "ios:preview": "eas build --platform ios --profile preview",
+    "update:preview": "eas update --branch preview --clear-cache",
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo run:android",
     "ios": "expo run:ios",

@@ -8,11 +8,18 @@ import Storage from './storage';
 export interface Account {
   id: string;
   email: string;
+  googleId?: string;
 }
 const current = 'mew.account';
 export function cachedAccount(): Account | null {
   const raw = Storage.getItemSync(current);
-  return raw ? JSON.parse(raw) : null;
+  if (!raw) return null;
+  const account = JSON.parse(raw) as Account;
+  if (account.email && !account.googleId) {
+    account.googleId = account.id;
+    remember(account);
+  }
+  return account;
 }
 export function remember(user: Account | null) {
   if (user) Storage.setItemSync(current, JSON.stringify(user));
@@ -56,6 +63,7 @@ interface State {
   book: Book;
   save: (changes: Partial<Book>) => boolean;
   signOut: () => void;
+  linkGoogle: () => Promise<void>;
   dark: boolean;
   c: typeof light;
 }
@@ -74,11 +82,13 @@ export function Session({
   initial,
   children,
   signOut,
+  linkGoogle,
 }: {
   account: Account;
   initial: Book;
   children: ReactNode;
   signOut: () => void;
+  linkGoogle: () => Promise<void>;
 }) {
   const { t } = useLanguage();
   const [book, setBook] = useState(initial);
@@ -95,7 +105,7 @@ export function Session({
     }
   }
   return (
-    <Context.Provider value={{ book, account, save, signOut, ...palette }}>
+    <Context.Provider value={{ book, account, save, signOut, linkGoogle, ...palette }}>
       {children}
     </Context.Provider>
   );
